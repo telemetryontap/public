@@ -54,4 +54,4 @@ If the app's data practices ever change (for example, if a future version adds o
 If you have questions about this policy or the app's privacy practices, contact:
 
 **Robert Lisiecki**
-Email: robert.lisiecki@telemetryontap.com
+Email: telemetryontap@gmail.com
